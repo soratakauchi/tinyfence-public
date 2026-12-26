@@ -9,6 +9,8 @@ This repository is the public home for TinyFence. It holds the download page, th
 - Download page: [https://soratakauchi.github.io/tinyfence-public/](https://soratakauchi.github.io/tinyfence-public/)
 - Issues: [github.com/soratakauchi/tinyfence-public/issues](https://github.com/soratakauchi/tinyfence-public/issues)
 - Discussions: [github.com/soratakauchi/tinyfence-public/discussions](https://github.com/soratakauchi/tinyfence-public/discussions)
+- Core project: [TinyFence Core](https://github.com/users/soratakauchi/projects/1)
+- Platforms project: [TinyFence Platforms](https://github.com/users/soratakauchi/projects/2)
 
 ## Download
 
@@ -20,6 +22,15 @@ This repository is the public home for TinyFence. It holds the download page, th
 Use an administrator account on an Intel or Apple silicon Mac running macOS 12 or newer. TinyFence includes its own runtime. Node, Xcode, Homebrew, and Command Line Tools are required only if you are building the app yourself.
 
 Setup asks for Mac first-login defaults, the number of children, then each child’s name, password, and starting websites. If FileVault is on, setup asks for this Mac account password so each child can unlock the disk. After setup, parent controls open on this Mac.
+
+## Work tracks
+
+TinyFence work is split into two public projects. Pick the lowest priority number first.
+
+- [TinyFence Core](https://github.com/users/soratakauchi/projects/1): parent controls, child experience, edge cases, activity, approval from anywhere, and screen time.
+- [TinyFence Platforms](https://github.com/users/soratakauchi/projects/2): make the current product market ready on Mac, Ubuntu, Windows, and phones, then bring later core features to each platform.
+
+A platform issue is done only when a family can download a finished installer, set it up, and use parent and child controls. Issues labeled `agent-ready` include the brief, acceptance checks, and constraints.
 
 ## How to take part
 
