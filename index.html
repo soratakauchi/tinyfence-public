@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fffdf6">
-  <meta name="description" content="TinyFence lets a parent choose which websites a child can open on a Mac, and review new website requests from the parent account.">
+  <meta name="description" content="TinyFence lets a parent choose which websites a child can open on a family Mac, including each site’s subdomains and related domains, and answer new website requests on the same Mac.">
   <title>TinyFence — A parent-picked web for kids</title>
   <link rel="icon" href="assets/fence.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/site.css">
@@ -19,6 +19,7 @@
     <nav aria-label="Main">
       <a href="#day">A day with TinyFence</a>
       <a href="#setup">Set it up</a>
+      <a href="#check">Check the download</a>
       <a class="guide" href="#setup">Download for Mac
         <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5l14 14M6 19h13V6"/></svg>
       </a>
@@ -28,29 +29,29 @@
   <main id="main">
     <section class="wrap hero" aria-labelledby="title">
       <div>
-        <p class="platform">For a family Mac</p>
+        <p class="platform">Current download: family Mac</p>
         <h1 id="title">Your child can explore.<br><em>You choose <span>the gates.</span></em></h1>
-        <p class="intro">TinyFence gives each child their own Mac account. Only the websites you allow will open in Chrome. When they want a new site, they ask, and you answer from the parent account on the same Mac.</p>
+        <p class="intro">TinyFence gives each child their own Mac account. Only the websites you allow will open in Chrome, including each site’s subdomains and related domains. When they want a new site, they ask, and you answer from the parent account on the same Mac.</p>
         <div class="actions">
           <a class="download" href="TinyFence.dmg" download>
             <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
             Download TinyFence for Mac
           </a>
           <a class="checksum" href="#day">See a day with TinyFence</a>
-          <a class="checksum" href="SHA256SUMS">
+          <a class="checksum" href="#check">
             <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2 3.5 5.5V11q0 7 8.5 11 8.5-4 8.5-11V5.5zM8.5 12l2.5 2.5 5-5"/></svg>
-            SHA256SUMS
+            Check the download
           </a>
         </div>
         <p class="release">Mac app <span>Intel and Apple silicon, macOS 12 or newer</span></p>
       </div>
-      <img class="scene" src="assets/garden.svg" width="640" height="510" alt="A fenced garden beside a phone showing a website request">
+      <img class="scene" src="assets/garden.svg" width="640" height="510" alt="A fenced garden beside a Mac showing a website request">
     </section>
 
     <section id="day" aria-labelledby="day-title">
       <div class="wrap">
         <h2 id="day-title">A day with TinyFence</h2>
-        <p class="lead">You do not need to be a technician to use TinyFence day to day. Here is the whole routine.</p>
+        <p class="lead">You do not need to be a technician to use TinyFence day to day. Here is the whole routine on the family Mac.</p>
         <ol class="story">
           <li>
             <span class="step-num">1</span>
@@ -70,17 +71,17 @@
               <path d="M8 24h48M20 36h16M20 42h24"/>
             </svg>
             <h3>They open a website</h3>
-            <p>If you already allowed the site, it opens. If you have not, TinyFence keeps it closed and lets them ask you.</p>
+            <p>If you already allowed the site, it opens, along with that site’s subdomains and related domains. If you have not, TinyFence keeps it closed and lets them ask you.</p>
           </li>
           <li>
             <span class="step-num">3</span>
             <svg aria-hidden="true" viewBox="0 0 64 64">
-              <rect x="22" y="8" width="20" height="48" rx="4"/>
-              <path d="M28 50h8M26 24h12M26 30h12"/>
-              <path d="M28 38l3 3 6-7"/>
+              <rect x="10" y="12" width="44" height="32" rx="4"/>
+              <path d="M24 52h16M32 44v8"/>
+              <path d="M22 30h20M26 38h12"/>
             </svg>
-            <h3>You answer as the parent</h3>
-            <p>On the parent account, open TinyFence. Tap Allow or Deny. You can also add a site yourself, such as a school page. No pairing code is needed.</p>
+            <h3>You answer on the same Mac</h3>
+            <p>On the parent account, open TinyFence. Tap Allow or Deny. You can also add a site yourself, such as a school page. No pairing code is needed. A child account cannot open parent controls.</p>
           </li>
           <li>
             <span class="step-num">4</span>
@@ -104,7 +105,8 @@
             <li>Install TinyFence once on the Mac</li>
             <li>Create each child’s name, password, and first websites</li>
             <li>Allow or deny new requests from the parent account</li>
-            <li>Remove a site when it is no longer needed</li>
+            <li>Add or remove a site, repair TinyFence, or uninstall it</li>
+            <li>Keep parent controls on the parent account</li>
           </ul>
         </article>
         <article>
@@ -114,6 +116,7 @@
             <li>Use Chrome for the websites you allowed</li>
             <li>Ask to visit a new site</li>
             <li>Wait for your answer</li>
+            <li>Stay out of parent controls</li>
           </ul>
         </article>
       </div>
@@ -127,7 +130,7 @@
           <li>
             <span class="step-num">1</span>
             <strong>Download TinyFence onto the Mac.</strong>
-            <span>Use the Download TinyFence for Mac button and save TinyFence.dmg.</span>
+            <span>Use the Download TinyFence for Mac button and save TinyFence.dmg. Check the file against SHA256SUMS before you install it.</span>
           </li>
           <li>
             <span class="step-num">2</span>
@@ -146,6 +149,16 @@
           </li>
         </ol>
 
+        <details class="helper" id="check">
+          <summary>Check the download</summary>
+          <p>A family can confirm the disk image is the TinyFence file published on this page.</p>
+          <ol>
+            <li>Download <a href="TinyFence.dmg" download>TinyFence.dmg</a> and <a href="SHA256SUMS">SHA256SUMS</a>.</li>
+            <li>On the Mac, open Terminal and run <code>shasum -a 256 TinyFence.dmg</code>.</li>
+            <li>The result should match the checksum in SHA256SUMS.</li>
+          </ol>
+        </details>
+
         <details class="helper">
           <summary>What this Mac needs</summary>
           <ul>
@@ -159,7 +172,7 @@
 
         <aside>
           <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5m0-9v.2"/></svg>
-          <p><strong>Chrome is the allowed browser.</strong> If a child opens another browser, TinyFence asks them to use Chrome. Unapproved websites stay closed.</p>
+          <p><strong>Chrome is the allowed browser.</strong> If a child opens another browser, TinyFence asks them to use Chrome. Unapproved websites stay closed. An allowed site can open its own subdomains and the related domains that page needs.</p>
         </aside>
       </div>
     </section>
