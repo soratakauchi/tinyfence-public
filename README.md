@@ -2,7 +2,9 @@
 
 TinyFence lets a parent choose which websites a child can open on a family Mac.
 
-Each child gets their own Mac account. Only the websites you allow will open in Chrome. When they want a new site, they ask, and you answer from the parent account on the same Mac.
+Each child gets their own Mac account. Only the websites you allow will open in Chrome, including each site’s subdomains and related domains. When they want a new site, they ask, and you answer from the parent account on the same Mac. A child account cannot open parent controls.
+
+The current public download is the Mac app. Ubuntu, Windows, and phone products are not on this download page yet.
 
 This repository is the public home for TinyFence. It holds the download page, the Mac disk image, and the place for families and the community to file requests and talk about the product.
 
@@ -18,11 +20,15 @@ This repository is the public home for TinyFence. It holds the download page, th
 1. Install [Google Chrome](https://www.google.com/chrome/) if it is not already in Applications.
 2. Open the [TinyFence download page](https://soratakauchi.github.io/tinyfence-public/), download [`TinyFence.dmg`](TinyFence.dmg), drag TinyFence to Applications, then open TinyFence.
 3. If macOS blocked the download, right-click TinyFence and choose Open.
-4. Confirm the disk image against [`SHA256SUMS`](SHA256SUMS) if you want to check the file you downloaded.
+4. Confirm the disk image against [`SHA256SUMS`](SHA256SUMS). On the Mac, run `shasum -a 256 TinyFence.dmg` and match the result to that file.
 
 Use an administrator account on an Intel or Apple silicon Mac running macOS 12 or newer. TinyFence includes its own runtime. Node, Xcode, Homebrew, and Command Line Tools are required only if you are building the app yourself.
 
 Setup asks for Mac first-login defaults, the number of children, then each child’s name, password, and starting websites. If FileVault is on, setup asks for this Mac account password so each child can unlock the disk. After setup, parent controls open on this Mac.
+
+## Roadmap
+
+The [download page](https://soratakauchi.github.io/tinyfence-public/#roadmap) has the public roadmap. Mac is the current family download. Ubuntu, then Windows, then phones come later, and only after a family can download and use that product. Later features include clearer parent and child pages, a parent view of child activity, approval from anywhere, and screen time by day and date. Account passwords stay on the family computer.
 
 ## Work tracks
 
@@ -92,9 +98,10 @@ These points help requesters describe a problem against the product as it works 
 - TinyFence runs on a family Mac. Intel and Apple silicon, macOS 12 or newer.
 - Each child uses their own Mac account. The parent uses an administrator account on the same Mac.
 - Chrome is the allowed browser for the child.
-- Only websites the parent allowed will open. A child can ask for a new site. The parent allows or denies the request from parent controls on that Mac.
-- Parent controls are for the parent account on that Mac.
+- Only websites the parent allowed will open, including that site’s subdomains and related domains. A child can ask for a new site. The parent allows or denies the request from parent controls on that Mac.
+- Parent controls are for the parent account on that Mac. A child account cannot open them.
 - Repair and uninstall are on the parent page. Uninstall leaves the child Mac accounts in place.
+- The public download is the Mac disk image. Other platforms stay off this page until a family can download and use them.
 
 ## Releases
 

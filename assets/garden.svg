@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 510">
   <title>A fenced garden in a browser</title>
-  <desc>A little orange fox peeks over a picket fence. Beside it, a phone shows a website request.</desc>
+  <desc>A little orange fox peeks over a picket fence. Beside it, a Mac shows a website request.</desc>
   <defs>
     <clipPath id="window">
       <rect x="68" y="64" width="474" height="343" rx="24"/>
@@ -118,29 +118,26 @@
     <circle cx="129" cy="422" r="5" fill="#ffca54"/>
     <circle cx="364" cy="406" r="5" fill="#ffca54"/>
 
-    <!-- Parent's phone -->
-    <g transform="rotate(8 501 338)">
-      <rect x="419" y="212" width="165" height="260" rx="29" fill="#193f36"/>
-      <rect x="424" y="207" width="165" height="260" rx="29" fill="#34604e" stroke="#193f36" stroke-width="4"/>
-      <rect x="432" y="215" width="149" height="244" rx="22" fill="#fffdf5" stroke="#193f36" stroke-width="3"/>
-      <rect x="485" y="224" width="43" height="7" rx="3.5" fill="#193f36"/>
-      <g fill="none" stroke="#193f36" stroke-width="2.2">
-        <path d="M550 227q7-6 14 0m-11 3q4-3 8 0m-4 3h.1"/>
-        <path d="M489 449h35" stroke-width="3.5"/>
+    <!-- Parent Mac on the same computer -->
+    <g transform="rotate(6 508 348)">
+      <rect x="408" y="228" width="196" height="148" rx="14" fill="#193f36"/>
+      <rect x="414" y="222" width="196" height="148" rx="14" fill="#34604e" stroke="#193f36" stroke-width="4"/>
+      <rect x="424" y="232" width="176" height="118" rx="8" fill="#fffdf5" stroke="#193f36" stroke-width="3"/>
+      <path d="M392 378h228l-16 22H408Z" fill="#34604e" stroke="#193f36" stroke-width="4" stroke-linejoin="round"/>
+      <rect x="478" y="386" width="56" height="6" rx="3" fill="#193f36"/>
+      <text x="512" y="258" font-family="system-ui, sans-serif" text-anchor="middle" font-size="16" font-weight="700" fill="#193f36">Site request</text>
+      <circle cx="512" cy="292" r="24" fill="#dff1e4"/>
+      <g stroke="#234d43" stroke-width="2.4" fill="none">
+        <circle cx="512" cy="292" r="16" fill="#a8dfe5"/>
+        <ellipse cx="512" cy="292" rx="7" ry="16"/>
+        <path d="M496 292h32m-28-9q14 6 28 0m-28 18q14-6 28 0"/>
+        <circle cx="526" cy="304" r="9" fill="#ffce60"/>
+        <path d="M523.5 301.5a2.4 2.4 0 1 1 4.2 1.8q-1.8.6-1.8 2.4m0 2.4h.1"/>
       </g>
-      <text x="506" y="269" font-family="system-ui, sans-serif" text-anchor="middle" font-size="17" font-weight="700" fill="#193f36">Site request</text>
-      <circle cx="506" cy="323" r="40" fill="#dff1e4"/>
-      <g stroke="#234d43" stroke-width="2.7" fill="none">
-        <circle cx="506" cy="323" r="27" fill="#a8dfe5"/>
-        <ellipse cx="506" cy="323" rx="12" ry="27"/>
-        <path d="M479 323h54m-48-16q21 9 42 0m-42 32q21-9 42 0"/>
-        <circle cx="529" cy="344" r="14.5" fill="#ffce60"/>
-        <path d="M525 340a4 4 0 1 1 7 3q-3 1-3 4m0 4h.1"/>
-      </g>
-      <circle cx="474" cy="403" r="23" fill="#fce0ce"/>
-      <circle cx="538" cy="403" r="23" fill="#216647"/>
-      <path d="M467 396l14 14m-14 0 14-14" stroke="#9e492c" stroke-width="4"/>
-      <path d="M528 403l7 7 13-15" fill="none" stroke="white" stroke-width="4"/>
+      <circle cx="484" cy="328" r="16" fill="#fce0ce"/>
+      <circle cx="540" cy="328" r="16" fill="#216647"/>
+      <path d="M479 323l10 10m-10 0 10-10" stroke="#9e492c" stroke-width="3.4"/>
+      <path d="M533 328l5 5 9-11" fill="none" stroke="white" stroke-width="3.4"/>
     </g>
     <use xlink:href="#star" transform="translate(604 370) scale(.76)"/>
   </g>
