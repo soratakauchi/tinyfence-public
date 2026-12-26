@@ -11,6 +11,7 @@ This repository is the public home for TinyFence. It holds the download page, th
 - Discussions: [github.com/soratakauchi/tinyfence-public/discussions](https://github.com/soratakauchi/tinyfence-public/discussions)
 - Core project: [TinyFence Core](https://github.com/users/soratakauchi/projects/1)
 - Platforms project: [TinyFence Platforms](https://github.com/users/soratakauchi/projects/2)
+- Security project: [TinyFence Security](https://github.com/users/soratakauchi/projects/3)
 
 ## Download
 
@@ -29,8 +30,11 @@ TinyFence work is split into two public projects. Pick the lowest priority numbe
 
 - [TinyFence Core](https://github.com/users/soratakauchi/projects/1): parent controls, child experience, edge cases, activity, approval from anywhere, and screen time.
 - [TinyFence Platforms](https://github.com/users/soratakauchi/projects/2): make the current product market ready on Mac, Ubuntu, Windows, and phones, then bring later core features to each platform.
+- [TinyFence Security](https://github.com/users/soratakauchi/projects/3): parent-only controls, closed unapproved sites, secret handling, and the same security bar on every platform.
 
 A platform issue is done only when a family can download a finished installer, set it up, and use parent and child controls. Issues labeled `agent-ready` include the brief, acceptance checks, and constraints.
+
+If a child can open a website the parent did not allow, or a child account can open parent controls, [report it privately](https://github.com/soratakauchi/tinyfence-public/security/advisories/new). Do not post bypass steps in a public issue.
 
 ## How to take part
 
