@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 510">
+  <title>A fenced garden in a browser</title>
+  <desc>A little orange fox peeks over a picket fence. Beside it, a phone shows a website request.</desc>
+  <defs>
+    <clipPath id="window">
+      <rect x="68" y="64" width="474" height="343" rx="24"/>
+    </clipPath>
+    <g id="picket" stroke="#234d43" stroke-width="3" stroke-linejoin="round">
+      <path d="M-16 421V316L0 300l16 16v105" fill="#fffdf3"/>
+      <path d="M11 315v94" stroke="#e2e8cd" stroke-width="5"/>
+      <circle cy="333" r="2.7" fill="#7d9684" stroke="none"/>
+      <circle cy="382" r="2.7" fill="#7d9684" stroke="none"/>
+    </g>
+    <g id="leaf">
+      <path d="M0 0Q-40-42-9-87Q28-56 0 0" fill="#5caa75" stroke="#234d43" stroke-width="3"/>
+      <path d="M0 0l-6-63" stroke="#234d43" stroke-width="2.5"/>
+    </g>
+    <g id="flower" fill="#fffdf5">
+      <ellipse cy="-7" rx="4.6" ry="7"/>
+      <ellipse cy="-7" rx="4.6" ry="7" transform="rotate(72)"/>
+      <ellipse cy="-7" rx="4.6" ry="7" transform="rotate(144)"/>
+      <ellipse cy="-7" rx="4.6" ry="7" transform="rotate(216)"/>
+      <ellipse cy="-7" rx="4.6" ry="7" transform="rotate(288)"/>
+      <circle r="4.6" fill="#ffb535"/>
+    </g>
+    <g id="paw" fill="#ec813a" stroke="#243f37" stroke-width="4">
+      <path d="M-25 0c0-16 10-25 25-25S25-16 25 0C25 16 16 20 0 20S-25 16-25 0Z"/>
+      <path d="M-9 18V9m18 9V9" fill="none" stroke-width="3"/>
+    </g>
+    <path id="star" d="M0-22Q2-2 17 0Q2 2 0 22Q-2 2-17 0Q-2-2 0-22" fill="#ffca54" stroke="#234d43" stroke-width="2.7"/>
+  </defs>
+
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#e3f2df" d="M56 235C35 137 105 54 215 62S383-5 477 36c99 43 158 173 116 285S413 482 274 453 28 390 56 235Z"/>
+    <ellipse cx="319" cy="443" rx="258" ry="18" fill="#cfe4c5"/>
+    <use xlink:href="#star" transform="translate(51 109) scale(.95)"/>
+    <use xlink:href="#star" transform="translate(95 47) scale(.58)"/>
+    <use xlink:href="#star" transform="translate(583 125)"/>
+    <path d="M555 63l14-16m-3 32 22-5" stroke="#216647" stroke-width="5"/>
+    <circle cx="550" cy="171" r="5" fill="#e59447"/>
+
+    <!-- Browser frame and rolling hills -->
+    <rect x="74" y="74" width="474" height="343" rx="24" fill="#84bb94" stroke="#193f36" stroke-width="4"/>
+    <g clip-path="url(#window)">
+      <path fill="#bce6ec" d="M68 64h474v343H68z"/>
+      <g transform="translate(409 191)">
+        <path stroke="#ffbb3f" stroke-width="4" d="M0-51v-9M26-44l5-8M44-26l8-5M51 0h9M44 26l8 5M26 44l5 8M0 51v9M-26 44l-5 8M-44 26l-8 5M-51 0h-9M-44-26l-8-5M-26-44l-5-8"/>
+        <circle r="39" fill="#ffcf58"/>
+      </g>
+      <path fill="#fffefa" d="M66 212a30 30 0 0 1 35-30 26 26 0 0 1 51 5 19 19 0 0 1 23 25zm384-40a16 16 0 0 1 18-15 25 25 0 0 1 47-4 19 19 0 0 1 21 19z"/>
+      <path d="M252 159q7-1 13 6 5-8 12-9m2-13q5-1 9 5 3-6 9-7" fill="none" stroke="#41796c" stroke-width="3"/>
+      <path d="M60 265Q145 212 256 268T436 244Q495 193 551 212V410H60Z" fill="#8ec7a5"/>
+      <path d="M50 230Q149 213 256 299T549 244V413H50" fill="#b8d784"/>
+      <path d="M60 309Q139 258 244 310Q357 254 558 275V414H60" fill="#76b778"/>
+      <path d="M80 277l10-21 10 21h-6l10 18H76l10-18zm27-8 14-33 15 33h-7l14 25H99l15-25zm276 8 14-33 14 33h-7l13 25h-41l14-25zm37-10 11-24 11 24h-6l10 20h-30l10-20z" fill="#458964"/>
+      <path d="M62 315q6-23 32-15c2-22 40-24 47-2 13-20 39-17 43 3 21-6 31 6 37 18l131-4q6-33 34-19 7-25 33-14 5-17 25-17v140H62" fill="#398668"/>
+
+      <!-- Fox -->
+      <g stroke="#243f37" stroke-width="4.5">
+        <path fill="#e7762e" d="M194 352q12-74 81-74t81 74"/>
+        <path fill="#fa913d" d="M213 206c-18-22-36-37-52-40-7 28-4 67 11 86q-5 10-8 16l12 1-12 11c20 10 50 47 111 47s91-37 111-47l-12-11 12-1-8-16c15-19 18-58 11-86-16 3-34 18-52 40-35-17-89-17-124 0Z"/>
+        <path fill="#f9ae8a" stroke="none" d="M178 235q-8-16-7-50 17 9 29 29-13 8-22 21zm194 0q8-16 7-50-17 9-29 29 13 8 22 21z"/>
+        <path fill="#fff5da" stroke="none" d="M169 280c32-20 68-14 106 11 38-25 74-31 106-11-25 17-52 44.5-106 44.5S194 297 169 280Z"/>
+        <path fill="#ffb258" stroke="none" d="M252 198q22-4 46 0l-9 19-6-9-8 17-8-17-6 9z"/>
+        <path fill="none" stroke-width="5" d="M210 257q10-16 24 0m82 0q14-16 24 0"/>
+        <path fill="none" stroke-width="3" d="M218 236l9-3m96 0 9 3"/>
+        <path d="M265 278q10-4 20 0c3 4-6 11-10 11s-13-7-10-11" fill="#243f37"/>
+        <path d="M265 294q4 6 10-1 6 7 10 1m-10-1v-5" fill="none" stroke-width="3"/>
+        <g fill="#f4a27c" stroke="none">
+          <ellipse cx="209" cy="277" rx="11" ry="5.5"/>
+          <ellipse cx="341" cy="277" rx="11" ry="5.5"/>
+        </g>
+      </g>
+
+      <!-- Fence -->
+      <path fill="#e5e9d1" stroke="#234d43" stroke-width="3.5" d="M60 323h488v21H60zm0 49h488v21H60z"/>
+      <use xlink:href="#picket" x="83"/>
+      <use xlink:href="#picket" x="131"/>
+      <use xlink:href="#picket" x="179"/>
+      <use xlink:href="#picket" x="227"/>
+      <use xlink:href="#picket" x="275" y="16"/>
+      <use xlink:href="#picket" x="323"/>
+      <use xlink:href="#picket" x="371"/>
+      <use xlink:href="#picket" x="419"/>
+      <use xlink:href="#picket" x="467"/>
+      <use xlink:href="#picket" x="515"/>
+      <use xlink:href="#paw" x="227" y="323"/>
+      <use xlink:href="#paw" x="323" y="323"/>
+
+      <!-- Toolbar -->
+      <path fill="#fffcf0" stroke="#193f36" stroke-width="4" d="M62 58h490v61H62z"/>
+      <g stroke="#193f36" stroke-width="2">
+        <circle cx="96" cy="92" r="6.5" fill="#f79473"/>
+        <circle cx="118" cy="92" r="6.5" fill="#ffce60"/>
+        <circle cx="140" cy="92" r="6.5" fill="#87c884"/>
+      </g>
+      <rect x="168" y="78" width="319" height="28" rx="14" fill="#e8efdf"/>
+      <rect x="185" y="90" width="12" height="9" rx="2" fill="#3e6b58"/>
+      <path d="M187.5 90v-2a3.5 3.5 0 0 1 7 0v2" fill="none" stroke="#3e6b58" stroke-width="2.3"/>
+      <path d="M209 92h96" stroke="#b6cdb9" stroke-width="5"/>
+      <path d="M505 86h14m-14 6h14m-14 6h14" stroke="#234d43" stroke-width="3"/>
+    </g>
+    <rect x="68" y="64" width="474" height="343" rx="24" fill="none" stroke="#193f36" stroke-width="4.5"/>
+
+    <!-- A few plants spill out of the garden -->
+    <use xlink:href="#leaf" transform="translate(93 422) rotate(-44)"/>
+    <use xlink:href="#leaf" transform="translate(94 410) rotate(-16) scale(1.1)"/>
+    <use xlink:href="#leaf" transform="translate(96 421) rotate(24) scale(.92)"/>
+    <use xlink:href="#leaf" transform="translate(110 425) rotate(57) scale(.86)"/>
+    <use xlink:href="#leaf" transform="translate(408 432) rotate(-42) scale(.82)"/>
+    <use xlink:href="#leaf" transform="translate(416 431) rotate(11) scale(1.05)"/>
+    <path fill="#66ad70" stroke="#234d43" stroke-width="3.5" d="M49 440c-5-25 23-43 43-27 3-25 41-36 56-11 20-25 46-9 49 6 8-14 34-14 42 5q18-9 28 9 19-15 37-2 10-23 34-15c4-15 37-17 42 3q19-14 37 0l34 34Z"/>
+    <path d="M62 440h356" stroke="#234d43" stroke-width="3.5"/>
+    <path d="M74 428l-5-6m11 6 2-6m58-7 6 6m3 1 4-10m39 14-5-6m9 6 3-6m147 1-5-6m10 6 3-9" stroke="#357b58" stroke-width="3"/>
+    <use xlink:href="#flower" transform="translate(100 398) scale(1.28)"/>
+    <use xlink:href="#flower" transform="translate(168 412) scale(.86)"/>
+    <use xlink:href="#flower" transform="translate(318 416) scale(.84)"/>
+    <circle cx="129" cy="422" r="5" fill="#ffca54"/>
+    <circle cx="364" cy="406" r="5" fill="#ffca54"/>
+
+    <!-- Parent's phone -->
+    <g transform="rotate(8 501 338)">
+      <rect x="419" y="212" width="165" height="260" rx="29" fill="#193f36"/>
+      <rect x="424" y="207" width="165" height="260" rx="29" fill="#34604e" stroke="#193f36" stroke-width="4"/>
+      <rect x="432" y="215" width="149" height="244" rx="22" fill="#fffdf5" stroke="#193f36" stroke-width="3"/>
+      <rect x="485" y="224" width="43" height="7" rx="3.5" fill="#193f36"/>
+      <g fill="none" stroke="#193f36" stroke-width="2.2">
+        <path d="M550 227q7-6 14 0m-11 3q4-3 8 0m-4 3h.1"/>
+        <path d="M489 449h35" stroke-width="3.5"/>
+      </g>
+      <text x="506" y="269" font-family="system-ui, sans-serif" text-anchor="middle" font-size="17" font-weight="700" fill="#193f36">Site request</text>
+      <circle cx="506" cy="323" r="40" fill="#dff1e4"/>
+      <g stroke="#234d43" stroke-width="2.7" fill="none">
+        <circle cx="506" cy="323" r="27" fill="#a8dfe5"/>
+        <ellipse cx="506" cy="323" rx="12" ry="27"/>
+        <path d="M479 323h54m-48-16q21 9 42 0m-42 32q21-9 42 0"/>
+        <circle cx="529" cy="344" r="14.5" fill="#ffce60"/>
+        <path d="M525 340a4 4 0 1 1 7 3q-3 1-3 4m0 4h.1"/>
+      </g>
+      <circle cx="474" cy="403" r="23" fill="#fce0ce"/>
+      <circle cx="538" cy="403" r="23" fill="#216647"/>
+      <path d="M467 396l14 14m-14 0 14-14" stroke="#9e492c" stroke-width="4"/>
+      <path d="M528 403l7 7 13-15" fill="none" stroke="white" stroke-width="4"/>
+    </g>
+    <use xlink:href="#star" transform="translate(604 370) scale(.76)"/>
+  </g>
+</svg>
