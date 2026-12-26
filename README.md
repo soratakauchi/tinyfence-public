@@ -9,6 +9,7 @@ The current public download is the Mac app. Ubuntu, Windows, and phone products 
 This repository is the public home for TinyFence. It holds the download page, the Mac disk image, and the place for families and the community to file requests and talk about the product.
 
 - Download page: [https://soratakauchi.github.io/tinyfence-public/](https://soratakauchi.github.io/tinyfence-public/)
+- How it works: [watch the walkthrough](https://soratakauchi.github.io/tinyfence-public/#watch)
 - Issues: [github.com/soratakauchi/tinyfence-public/issues](https://github.com/soratakauchi/tinyfence-public/issues)
 - Discussions: [github.com/soratakauchi/tinyfence-public/discussions](https://github.com/soratakauchi/tinyfence-public/discussions)
 - Core project: [TinyFence Core](https://github.com/users/soratakauchi/projects/1)
@@ -25,6 +26,8 @@ This repository is the public home for TinyFence. It holds the download page, th
 Use an administrator account on an Intel or Apple silicon Mac running macOS 12 or newer. TinyFence includes its own runtime. Node, Xcode, Homebrew, and Command Line Tools are required only if you are building the app yourself.
 
 Setup asks for Mac first-login defaults, the number of children, then each child’s name, password, and starting websites. If FileVault is on, setup asks for this Mac account password so each child can unlock the disk. After setup, parent controls open on this Mac.
+
+If you cannot download the Mac app, [watch how TinyFence works](https://soratakauchi.github.io/tinyfence-public/#watch) and send comments from that page or in [Discussions](https://github.com/soratakauchi/tinyfence-public/discussions).
 
 ## Roadmap
 
