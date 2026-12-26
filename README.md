@@ -29,10 +29,7 @@ Pick the form that matches the request. Search [open issues](https://github.com/
 | --- | --- |
 | Report something that is broken | [Bug report](https://github.com/soratakauchi/tinyfence-public/issues/new?template=bug_report.yml) |
 | Ask for a new capability | [Feature request](https://github.com/soratakauchi/tinyfence-public/issues/new?template=feature_request.yml) |
-| Ask how TinyFence works on a family Mac | [Q&A discussion](https://github.com/soratakauchi/tinyfence-public/discussions/new?category=q-a) |
-| Talk through an idea that is still forming | [Ideas discussion](https://github.com/soratakauchi/tinyfence-public/discussions/new?category=ideas) |
-| Share how your family or school uses TinyFence | [Show and tell](https://github.com/soratakauchi/tinyfence-public/discussions/new?category=show-and-tell) |
-| Talk about anything else around TinyFence | [General discussion](https://github.com/soratakauchi/tinyfence-public/discussions/new?category=general) |
+| Ask a question, share an idea, or talk with other families | [Discussions](https://github.com/soratakauchi/tinyfence-public/discussions) |
 
 Use an issue when the request should be tracked to a yes, a no, or a later release. Use a discussion when you want conversation, setup help, or a first look at an idea.
 
@@ -40,7 +37,7 @@ Each form asks for **Kind** and a one-sentence **Summary**, then the fields need
 
 Name the exact website address when a site stayed closed or opened. Approved sites are meant to include their subdomains and related domains, so `example.edu` and `www.example.edu` are worth checking together. If a child opens another browser, TinyFence asks them to use Chrome. That page is expected behavior.
 
-If an idea is still taking shape, start in Ideas. Open a feature request once the wanted behavior is clear.
+If an idea is still taking shape, start in [Discussions](https://github.com/soratakauchi/tinyfence-public/discussions). Open a feature request once the wanted behavior is clear.
 
 ## Security reports
 

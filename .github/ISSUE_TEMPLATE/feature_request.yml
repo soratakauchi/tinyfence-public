@@ -8,7 +8,7 @@ body:
       value: |
         Start with the family situation, then the change you want.
 
-        Search [existing issues](https://github.com/soratakauchi/tinyfence-public/issues) and [Ideas discussions](https://github.com/soratakauchi/tinyfence-public/discussions/categories/ideas) first. If the idea is still taking shape, begin in Ideas and open a feature request once the wanted behavior is clear.
+        Search [existing issues](https://github.com/soratakauchi/tinyfence-public/issues) and [Discussions](https://github.com/soratakauchi/tinyfence-public/discussions) first. If the idea is still taking shape, begin in Discussions and open a feature request once the wanted behavior is clear.
   - type: markdown
     attributes:
       value: |
