@@ -10,6 +10,7 @@ This repository is the public home for TinyFence. It holds the download page, th
 
 - Download page: [https://soratakauchi.github.io/tinyfence-public/](https://soratakauchi.github.io/tinyfence-public/)
 - How it works: [watch the walkthrough](https://soratakauchi.github.io/tinyfence-public/#watch)
+- Security: [privacy and data transparency](https://soratakauchi.github.io/tinyfence-public/#security)
 - Issues: [github.com/soratakauchi/tinyfence-public/issues](https://github.com/soratakauchi/tinyfence-public/issues)
 - Discussions: [github.com/soratakauchi/tinyfence-public/discussions](https://github.com/soratakauchi/tinyfence-public/discussions)
 - Core project: [TinyFence Core](https://github.com/users/soratakauchi/projects/1)
@@ -28,6 +29,10 @@ Use an administrator account on an Intel or Apple silicon Mac running macOS 12 o
 Setup asks for Mac first-login defaults, the number of children, then each child’s name, password, and starting websites. If FileVault is on, setup asks for this Mac account password so each child can unlock the disk. After setup, parent controls open on this Mac.
 
 If you cannot download the Mac app, [watch how TinyFence works](https://soratakauchi.github.io/tinyfence-public/#watch) and send comments from that page or in [Discussions](https://github.com/soratakauchi/tinyfence-public/discussions).
+
+## Security
+
+The [download page](https://soratakauchi.github.io/tinyfence-public/#security) has the public security promise. TinyFence keeps allow lists, website requests, and account passwords on the family Mac. There is no TinyFence cloud account. Remote notification will be optional, and a parent can leave it off. We aim to collect no family data on a public cloud except the minimum a chosen feature needs in order to work. The same section lists what stays on the Mac and what can leave it today.
 
 ## Roadmap
 
