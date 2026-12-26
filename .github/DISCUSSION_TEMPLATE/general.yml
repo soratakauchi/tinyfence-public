@@ -3,7 +3,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Talk about TinyFence with other families. The same fields are in the [general template](https://github.com/soratakauchi/tinyfence-public#general). Leave passwords and private family details out of this post.
+        Talk about TinyFence with other families. Leave passwords and private family details out of this post.
   - type: markdown
     attributes:
       value: |

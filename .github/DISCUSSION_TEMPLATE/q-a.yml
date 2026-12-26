@@ -3,7 +3,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Ask how TinyFence works on a family Mac. The same fields are in the [question template](https://github.com/soratakauchi/tinyfence-public#question). Leave passwords and private family details out of this post.
+        Ask how TinyFence works on a family Mac. Leave passwords and private family details out of this post.
   - type: markdown
     attributes:
       value: |

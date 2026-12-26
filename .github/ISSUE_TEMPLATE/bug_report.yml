@@ -8,7 +8,7 @@ body:
       value: |
         Thank you for helping keep TinyFence working for families.
 
-        Search [existing issues](https://github.com/soratakauchi/tinyfence-public/issues) first. The same fields are in the [bug report template](https://github.com/soratakauchi/tinyfence-public#bug-report). Leave passwords, children’s full names, and other private family details out of this report.
+        Search [existing issues](https://github.com/soratakauchi/tinyfence-public/issues) first. Leave passwords, children’s full names, and other private family details out of this report.
 
         If a child can open a website the parent did not allow, or a child account can open parent controls, [report it privately](https://github.com/soratakauchi/tinyfence-public/security/advisories/new).
   - type: markdown

@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Start with the family situation, then the change you want. The same fields are in the [feature request template](https://github.com/soratakauchi/tinyfence-public#feature-request).
+        Start with the family situation, then the change you want.
 
         Search [existing issues](https://github.com/soratakauchi/tinyfence-public/issues) and [Ideas discussions](https://github.com/soratakauchi/tinyfence-public/discussions/categories/ideas) first. If the idea is still taking shape, begin in Ideas and open a feature request once the wanted behavior is clear.
   - type: markdown

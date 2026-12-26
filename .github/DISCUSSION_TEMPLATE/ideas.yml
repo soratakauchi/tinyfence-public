@@ -3,7 +3,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Share an idea that is still forming. The same fields are in the [idea template](https://github.com/soratakauchi/tinyfence-public#idea). When the wanted behavior is clear, open a [feature request](https://github.com/soratakauchi/tinyfence-public/issues/new?template=feature_request.yml).
+        Share an idea that is still forming. When the wanted behavior is clear, open a [feature request](https://github.com/soratakauchi/tinyfence-public/issues/new?template=feature_request.yml).
   - type: markdown
     attributes:
       value: |
