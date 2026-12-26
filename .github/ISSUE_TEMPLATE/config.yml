@@ -9,6 +9,9 @@ contact_links:
   - name: Share an idea
     url: https://github.com/soratakauchi/tinyfence-public/discussions/new?category=ideas
     about: Talk through a feature idea that is still forming.
+  - name: Request templates
+    url: https://github.com/soratakauchi/tinyfence-public#how-to-take-part
+    about: Copy a bug, feature, question, idea, story, or security template.
   - name: Report a security issue privately
     url: https://github.com/soratakauchi/tinyfence-public/security/advisories/new
     about: Use this when a child can open a site the parent did not allow, or a child account can open parent controls.

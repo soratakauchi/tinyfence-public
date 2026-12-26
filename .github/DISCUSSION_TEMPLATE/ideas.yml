@@ -1,0 +1,41 @@
+title: "Idea: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share an idea that is still forming. The same fields are in the [idea template](https://github.com/soratakauchi/tinyfence-public#idea). When the wanted behavior is clear, open a [feature request](https://github.com/soratakauchi/tinyfence-public/issues/new?template=feature_request.yml).
+  - type: markdown
+    attributes:
+      value: |
+        ### Kind
+        idea
+  - type: input
+    id: summary
+    attributes:
+      label: Summary
+      description: One sentence that states the idea.
+      placeholder: A calmer way for a child to wait after asking for a site
+    validations:
+      required: true
+  - type: textarea
+    id: situation
+    attributes:
+      label: Family situation
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Possible change
+    validations:
+      required: true
+  - type: textarea
+    id: questions
+    attributes:
+      label: Open questions
+      description: List anything that still needs a decision.
+      placeholder: |
+        - Should the waiting page name the site?
+        - Should the child be able to cancel the request?
+    validations:
+      required: false

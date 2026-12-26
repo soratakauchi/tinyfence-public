@@ -1,0 +1,37 @@
+title: "Story: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share how a family, classroom, or household uses TinyFence. The same fields are in the [show and tell template](https://github.com/soratakauchi/tinyfence-public#show-and-tell). Leave children’s full names and other private details out of this post.
+  - type: markdown
+    attributes:
+      value: |
+        ### Kind
+        story
+  - type: input
+    id: summary
+    attributes:
+      label: Summary
+      description: One sentence that states the story.
+      placeholder: Two children share one Mac, each with their own website list
+    validations:
+      required: true
+  - type: textarea
+    id: who
+    attributes:
+      label: Who uses TinyFence
+    validations:
+      required: true
+  - type: textarea
+    id: works
+    attributes:
+      label: What works well
+    validations:
+      required: true
+  - type: textarea
+    id: hard
+    attributes:
+      label: What is still hard
+    validations:
+      required: false

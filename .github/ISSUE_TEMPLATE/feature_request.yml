@@ -6,13 +6,26 @@ body:
   - type: markdown
     attributes:
       value: |
-        Start with the family situation, then the change you want.
+        Start with the family situation, then the change you want. The same fields are in the [feature request template](https://github.com/soratakauchi/tinyfence-public#feature-request).
 
         Search [existing issues](https://github.com/soratakauchi/tinyfence-public/issues) and [Ideas discussions](https://github.com/soratakauchi/tinyfence-public/discussions/categories/ideas) first. If the idea is still taking shape, begin in Ideas and open a feature request once the wanted behavior is clear.
+  - type: markdown
+    attributes:
+      value: |
+        ### Kind
+        feature
+  - type: input
+    id: summary
+    attributes:
+      label: Summary
+      description: One sentence that states the ask.
+      placeholder: Let a parent allow a site for one afternoon, then close it again
+    validations:
+      required: true
   - type: dropdown
     id: who
     attributes:
-      label: Who needs this?
+      label: Who needs this
       options:
         - Parent
         - Child
@@ -24,25 +37,41 @@ body:
   - type: textarea
     id: today
     attributes:
-      label: What happens today?
+      label: What happens today
     validations:
       required: true
   - type: textarea
     id: wanted
     attributes:
-      label: What should happen instead?
+      label: What should happen
     validations:
       required: true
   - type: textarea
-    id: parent-use
+    id: parent-flow
     attributes:
-      label: How would a parent use this on the same Mac?
+      label: Parent flow
+      description: Number the steps a parent would take on the same Mac.
+      placeholder: |
+        1. Open parent controls
+        2. Allow the site
+        3. Choose how long it stays open
+    validations:
+      required: true
+  - type: textarea
+    id: child-flow
+    attributes:
+      label: Child flow
+      description: Number the steps a child would take. Write Not involved if the child does not see this change.
+      placeholder: |
+        1. The child asks for the site
+        2. After the parent allows it, the child opens it in Chrome
     validations:
       required: true
   - type: dropdown
     id: allow-list
     attributes:
-      label: Does this change which websites a child can open?
+      label: Allow-list impact
+      description: Does this change which websites a child can open?
       options:
         - Yes
         - No
@@ -50,8 +79,21 @@ body:
     validations:
       required: true
   - type: textarea
-    id: extra
+    id: acceptance
     attributes:
-      label: Anything else that would help
+      label: Acceptance
+      description: List the checks a later build must pass. These lines are the implementation brief.
+      placeholder: |
+        - A parent can allow a site for a chosen length of time
+        - The child can open that site in Chrome while it is allowed
+        - After the time ends, the site stays closed
+    validations:
+      required: true
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out of scope
+      description: Name nearby changes this request is leaving out. Write None if there are none.
+      placeholder: Remote approval from another device
     validations:
       required: false

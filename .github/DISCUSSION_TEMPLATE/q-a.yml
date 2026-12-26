@@ -1,0 +1,59 @@
+title: "Question: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ask how TinyFence works on a family Mac. The same fields are in the [question template](https://github.com/soratakauchi/tinyfence-public#question). Leave passwords and private family details out of this post.
+  - type: markdown
+    attributes:
+      value: |
+        ### Kind
+        question
+  - type: input
+    id: summary
+    attributes:
+      label: Summary
+      description: One sentence that states the question.
+      placeholder: Where does a parent review a child’s website request?
+    validations:
+      required: true
+  - type: textarea
+    id: trying
+    attributes:
+      label: What I am trying to do
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What I already tried
+    validations:
+      required: true
+  - type: dropdown
+    id: mac
+    attributes:
+      label: Mac
+      options:
+        - Apple silicon
+        - Intel
+        - Not sure
+    validations:
+      required: false
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: macOS 15.2
+    validations:
+      required: false
+  - type: dropdown
+    id: account
+    attributes:
+      label: Account
+      options:
+        - Parent
+        - Child
+        - Both
+        - Not sure
+    validations:
+      required: false

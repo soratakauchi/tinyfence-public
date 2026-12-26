@@ -1,0 +1,26 @@
+title: "Note: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Talk about TinyFence with other families. The same fields are in the [general template](https://github.com/soratakauchi/tinyfence-public#general). Leave passwords and private family details out of this post.
+  - type: markdown
+    attributes:
+      value: |
+        ### Kind
+        general
+  - type: input
+    id: summary
+    attributes:
+      label: Summary
+      description: One sentence that states the note.
+      placeholder: A short note for other families setting up TinyFence
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What you want other people to know, ask, or talk through.
+    validations:
+      required: true
