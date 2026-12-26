@@ -1,0 +1,57 @@
+name: Feature request
+description: Ask for a new TinyFence capability
+title: "Feature: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Start with the family situation, then the change you want.
+
+        Search [existing issues](https://github.com/soratakauchi/tinyfence-public/issues) and [Ideas discussions](https://github.com/soratakauchi/tinyfence-public/discussions/categories/ideas) first. If the idea is still taking shape, begin in Ideas and open a feature request once the wanted behavior is clear.
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who needs this?
+      options:
+        - Parent
+        - Child
+        - Teacher or other adult looking after a child’s Mac
+        - Household with several children
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: What happens today?
+    validations:
+      required: true
+  - type: textarea
+    id: wanted
+    attributes:
+      label: What should happen instead?
+    validations:
+      required: true
+  - type: textarea
+    id: parent-use
+    attributes:
+      label: How would a parent use this on the same Mac?
+    validations:
+      required: true
+  - type: dropdown
+    id: allow-list
+    attributes:
+      label: Does this change which websites a child can open?
+      options:
+        - Yes
+        - No
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else that would help
+    validations:
+      required: false

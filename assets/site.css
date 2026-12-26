@@ -235,8 +235,10 @@ button:focus-visible { outline-color: #ffdfa8; outline-offset: 2px; }
 aside { display: flex; gap: .7em; grid-column: 1 / -1; padding: 1.2rem 1.4rem; background: #fff1d2; border-radius: .85rem; }
 aside svg { margin-top: .18em; }
 aside p { color: var(--ink); }
-footer { border-top: 1px solid var(--rule); font-size: .9rem; }
+footer { border-top: 1px solid var(--rule); font-size: .9rem; flex-wrap: wrap; }
 footer .brand { font-size: 1.25rem; }
+.footer-links { display: flex; flex-wrap: wrap; gap: .6em 1.1em; }
+.footer-links a { color: var(--ink); text-decoration: none; font-weight: 650; }
 
 @media (max-width: 850px) {
   .hero { grid-template-columns: 1fr; justify-items: center; text-align: center; padding-block: 3rem 2rem; }
@@ -260,6 +262,7 @@ footer .brand { font-size: 1.25rem; }
   .actions { gap: 1.35rem 1rem; }
   .download { font-size: 1rem; padding-inline: 1.15em; }
   .checksum { font-size: .8rem; }
+  footer { align-items: flex-start; }
 }
 
 @media (max-width: 365px) {

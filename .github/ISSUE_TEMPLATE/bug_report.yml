@@ -1,0 +1,82 @@
+name: Bug report
+description: Report something that is broken on a family Mac
+title: "Bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping keep TinyFence working for families.
+
+        Search [existing issues](https://github.com/soratakauchi/tinyfence-public/issues) first. Leave passwords, children’s full names, and other private family details out of this report.
+
+        If a child can open a website the parent did not allow, or a child account can open parent controls, [report it privately](https://github.com/soratakauchi/tinyfence-public/security/advisories/new) instead of filing it here.
+  - type: dropdown
+    id: mac
+    attributes:
+      label: Mac
+      options:
+        - Apple silicon
+        - Intel
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      description: For example, macOS 15.2. You can find this in Apple menu > About This Mac.
+      placeholder: macOS 15.2
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did this happen?
+      options:
+        - Download or install
+        - Setup
+        - Child account
+        - Parent controls
+        - Uninstall or repair
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect TinyFence to do?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What actually happened?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps that lead to the problem
+      description: Number the steps. Include the website or app involved, if there is one.
+      placeholder: |
+        1. Sign in to the child account
+        2. Open Chrome
+        3. Visit ...
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Website address, if this is about a site
+      description: Use the full address, such as https://www.example.com/page
+      placeholder: https://
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else that would help
+      description: Error text from the TinyFence page is useful. Leave out passwords and personal files.
+    validations:
+      required: false

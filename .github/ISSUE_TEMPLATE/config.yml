@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Download TinyFence
+    url: https://soratakauchi.github.io/tinyfence-public/
+    about: Get the current Mac disk image and setup steps.
+  - name: Ask a question
+    url: https://github.com/soratakauchi/tinyfence-public/discussions/new?category=q-a
+    about: Ask how TinyFence works on a family Mac.
+  - name: Share an idea
+    url: https://github.com/soratakauchi/tinyfence-public/discussions/new?category=ideas
+    about: Talk through a feature idea that is still forming.
+  - name: Report a security issue privately
+    url: https://github.com/soratakauchi/tinyfence-public/security/advisories/new
+    about: Use this when a child can open a site the parent did not allow, or a child account can open parent controls.
