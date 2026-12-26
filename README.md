@@ -26,6 +26,10 @@ Use an administrator account on an Intel or Apple silicon Mac running macOS 12 o
 
 Setup asks for Mac first-login defaults, the number of children, then each child’s name, password, and starting websites. If FileVault is on, setup asks for this Mac account password so each child can unlock the disk. After setup, parent controls open on this Mac.
 
+## Roadmap
+
+The [download page](https://soratakauchi.github.io/tinyfence-public/#roadmap) has the public roadmap. Mac is the current family download. Ubuntu, then Windows, then phones come later, and only after a family can download and use that product. Later features include clearer parent and child pages, a parent view of child activity, approval from anywhere, and screen time by day and date. Account passwords stay on the family computer.
+
 ## Work tracks
 
 TinyFence work is split into two public projects. Pick the lowest priority number first.
