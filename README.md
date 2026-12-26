@@ -36,7 +36,7 @@ The [download page](https://soratakauchi.github.io/tinyfence-public/#security) h
 
 ## Roadmap
 
-The [download page](https://soratakauchi.github.io/tinyfence-public/#roadmap) has the public roadmap. Mac is the current family download. Ubuntu, then Windows, then phones come later, and only after a family can download and use that product. Later features include clearer parent and child pages, a parent view of child activity, approval from anywhere, and screen time by day and date. Account passwords stay on the family computer.
+The [download page](https://soratakauchi.github.io/tinyfence-public/#roadmap) has the public roadmap. Mac is the current family download. The current download asks a child to use Chrome. The planned product lets a child use any browser, and unapproved websites stay closed. Ubuntu, then Windows, then phones come later, and only after a family can download and use that product. Later features include clearer parent and child pages, a parent view of child activity, approval from anywhere, and screen time by day and date. Account passwords stay on the family computer.
 
 ## Work tracks
 
@@ -64,7 +64,7 @@ Use an issue when the request should be tracked to a yes, a no, or a later relea
 
 Each form asks for **Kind** and a one-sentence **Summary**, then the fields needed to understand the request and carry it out. Fill every required field. First-time requests can follow the form as written.
 
-Name the exact website address when a site stayed closed or opened. Approved sites are meant to include their subdomains and related domains, so `example.edu` and `www.example.edu` are worth checking together. If a child opens another browser, TinyFence asks them to use Chrome. That page is expected behavior.
+Name the exact website address when a site stayed closed or opened. Approved sites are meant to include their subdomains and related domains, so `example.edu` and `www.example.edu` are worth checking together. On the current download, if a child opens another browser, TinyFence asks them to use Chrome. That page is expected behavior until the planned any-browser product ships.
 
 If an idea is still taking shape, start in [Discussions](https://github.com/soratakauchi/tinyfence-public/discussions). Open a feature request once the wanted behavior is clear.
 
@@ -105,7 +105,8 @@ These points help requesters describe a problem against the product as it works 
 
 - TinyFence runs on a family Mac. Intel and Apple silicon, macOS 12 or newer.
 - Each child uses their own Mac account. The parent uses an administrator account on the same Mac.
-- Chrome is the allowed browser for the child.
+- On the current download, Chrome is the allowed browser for the child. If a child opens another browser, TinyFence asks them to use Chrome.
+- The planned product lets a child use any browser. Unapproved websites stay closed.
 - Only websites the parent allowed will open, including that site’s subdomains and related domains. A child can ask for a new site. The parent allows or denies the request from parent controls on that Mac.
 - Parent controls are for the parent account on that Mac. A child account cannot open them.
 - Repair and uninstall are on the parent page. Uninstall leaves the child Mac accounts in place.
